@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [PCB_LED_Distribution_Board.PrjPcb]
+   Generated File[LED_DistributionBoard.TXT]
+   Generated File[LED_DistributionBoard.LDP]
+   Generated File[LED_DistributionBoard.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 16:41:39 On 28/03/2026

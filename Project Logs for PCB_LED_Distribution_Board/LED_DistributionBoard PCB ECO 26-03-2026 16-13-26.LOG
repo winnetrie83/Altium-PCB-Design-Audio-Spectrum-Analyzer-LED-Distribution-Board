@@ -1,0 +1,117 @@
+Added Component: Designator=J1(Connector3P)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'JST Sales America Inc.'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "B3B-PH-K-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J2(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J3(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J4(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J5(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J6(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J7(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J8(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J9(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J10(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J11(MaleHeader3P)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "SAMTEC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "MTSW-101-09-L-D-210"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MTSW-101-09-L-D-210/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetJ1_1 Pin=J1-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J2-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J3-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J4-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J5-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J6-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J7-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J8-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J9-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J10-1
+Added Pin To Net: NetName=NetJ1_1 Pin=J11-1
+Added Net: Name=NetJ1_1
+Added Pin To Net: NetName=NetJ1_2 Pin=J1-2
+Added Pin To Net: NetName=NetJ1_2 Pin=J2-2
+Added Net: Name=NetJ1_2
+Added Pin To Net: NetName=NetJ1_3 Pin=J1-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J2-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J3-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J4-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J5-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J6-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J7-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J8-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J9-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J10-3
+Added Pin To Net: NetName=NetJ1_3 Pin=J11-3
+Added Net: Name=NetJ1_3
+Added Pin To Net: NetName=NetJ3_2 Pin=J3-2
+Added Pin To Net: NetName=NetJ3_2 Pin=J4-2
+Added Net: Name=NetJ3_2
+Added Pin To Net: NetName=NetJ5_2 Pin=J5-2
+Added Pin To Net: NetName=NetJ5_2 Pin=J6-2
+Added Net: Name=NetJ5_2
+Added Pin To Net: NetName=NetJ7_2 Pin=J7-2
+Added Pin To Net: NetName=NetJ7_2 Pin=J8-2
+Added Net: Name=NetJ7_2
+Added Pin To Net: NetName=NetJ9_2 Pin=J9-2
+Added Pin To Net: NetName=NetJ9_2 Pin=J10-2
+Added Net: Name=NetJ9_2
+Added Class: Name=Distribution_Board
